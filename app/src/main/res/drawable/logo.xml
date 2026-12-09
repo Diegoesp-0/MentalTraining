@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:pathData="M70,95 C68,80 62,65 50,52 M50,52 C42,44 30,40 18,38 M50,52 C48,40 46,28 40,15 M58,62 C64,50 72,38 82,28 M62,70 C72,66 82,62 92,60 M30,41 C26,44 24,48 22,52 M22,39 C18,35 14,32 10,30 M44,32 C38,28 33,24 28,22 M46,30 C50,25 54,21 58,18 M74,36 C76,28 76,20 76,14 M54,56 C47,59 40,62 34,64 M80,61 C83,66 85,71 86,76"
+        android:strokeWidth="3"
+        android:strokeColor="#8FC9BD"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:fillColor="#8FC9BD"
+        android:pathData="M14,38 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M36,15 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M78,28 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M88,60 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M18.5,52 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 M6.5,30 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 M24.5,22 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 M54.5,18 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 M72.5,14 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 M30.5,64 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 M82.5,76 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>
